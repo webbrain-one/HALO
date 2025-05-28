@@ -5,7 +5,6 @@
 </h1>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Python-3.10%2B-blue.svg" alt="Python Versions">
   <a href="https://arxiv.org/abs/2505.13516"><img src="https://img.shields.io/badge/Arxiv-2505.13516-b31b1b.svg?logo=arXiv" alt=""></a>
   <img src="https://img.shields.io/badge/License-MIT-red.svg" alt="License">
 </div>
@@ -17,7 +16,7 @@
   <a href="https://github.com/Haaareally">Junyi Tang</a>,
   <a href="https://github.com/Xwwww-yp">Yipeng Wang</a>
   <br>
-  <b>Email: </b>
+  <b>Contact: </b>
   <a href="mailto:japhonehou@gmail.com">japhonehou@gmail.com</a>
 </p>
 
